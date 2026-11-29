@@ -6,7 +6,7 @@ A remake of *Gigolo*, a 1982 Atari 2600 memory-and-evasion game, built in Lua fo
 
 ![Gameplay screenshot](screenshot-gameplay.png)
 
-Final project for a games systems course (CS 86), built with a partner, *[partner's name]*. Educational project; not affiliated with the original game's publisher.
+Project for a games systems course (CS 86), built with a partner. Educational project; not affiliated with the original game's publisher.
 
 ## About the original
 
@@ -28,7 +28,7 @@ You can hold A or B to run, which lets you outrun the mugger but not the police 
 - **Make it more playable.** Playtesters struggled to avoid the police, so the chasing officer moves at the player's running speed, and the stun when you enter a wrong house is what lets him catch up. The police chase you only after a mistake, which makes the first minutes less punishing.
 - **Replace the manual.** Original Atari cartridges came with a paper manual, so the remake has a "How to play" screen.
 
-The full design write-up is in [`writeup/README.md`](writeup/README.md).
+The full design write-up, written together with my partner, is in [`writeup/README.md`](writeup/README.md).
 
 ## Technical highlights
 
@@ -75,7 +75,7 @@ Then, in TIC-80, run `load exported_game.lua` and `export html remake.zip`, unzi
 
 ## My role
 
-*[Describe what you personally built, for example the pathfinding, the sprites, the scoring and game states, or the write-up, and name your partner's parts.]*
+My partner and I chose the game together. She set up much of the sprite and tile framework and wrote the first full draft of the write-up. I wrote the majority of the code, including the pathfinding AI for the police and mugger, all of the button mapping and interactivity, and the debugging, and I edited and refined the write-up into its final form. The general framework was a joint starting point, and I built it up into the finished game.
 
 ## Credits
 
